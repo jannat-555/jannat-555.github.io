@@ -43,6 +43,10 @@ nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
 .btn.ghost{border:1px solid rgba(238,244,243,.5);color:var(--hero-ink)}
 .btn:hover{filter:brightness(1.08)}
 
+.portrait{float:right;width:180px;height:180px;border-radius:50%;object-fit:cover;border:4px solid var(--gold);margin:0 0 1rem 1.5rem}
+.title-card{display:flow-root}
+@media (max-width:600px){.portrait{float:none;display:block;width:130px;height:130px;margin:0 0 1.25rem}}
+
 /* sections */
 section{padding:3.5rem 0 0}
 section:last-of-type{padding-bottom:4rem}
@@ -99,6 +103,7 @@ footer{border-top:1px solid var(--line);padding:1.5rem 0;color:var(--muted);font
       <a href="#contact">Contact</a>
     </nav>
     <div class="hero">
+      <img class="portrait" src="photo.jpg" alt="Portrait of Hure Jannat Tabassuma">
       <h1>Hure Jannat Tabassuma</h1>
       <p class="role">Undergraduate researcher in the Science of Hadith and Islamic Studies at International Islamic University Chittagong.</p>
       <div class="title-card">
@@ -107,7 +112,7 @@ footer{border-top:1px solid var(--line);padding:1.5rem 0;color:var(--muted);font
       </div>
       <div class="btns">
         <a class="btn primary" href="#contact">Get in touch</a>
-        <a class="btn ghost" href="Academic_CV_-_Hure_Jannat_Tabassuma.pdf" download>Download CV</a>
+        <a class="btn ghost" href="Academic%20CV%20-%20Hure%20Jannat%20Tabassuma.pdf" download>Download CV</a>
       </div>
     </div>
   </div>
